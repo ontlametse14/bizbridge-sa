@@ -11,7 +11,7 @@ test('sample acceptance values, navigation, persistence and safe exit', async ({
   await page.getByRole('button',{name:'Add product',exact:true}).click()
   await page.getByLabel('Product name',{exact:true}).fill('Acceptance Cleaner')
   await page.getByLabel('Selling price (R)',{exact:true}).fill('120')
-  await page.getByLabel('Unit cost (R, optional)',{exact:true}).fill('70')
+  await expect(page.getByLabel('Unit cost (R, optional)',{exact:true})).toHaveCount(0)
   await page.getByLabel('Opening stock',{exact:true}).fill('20')
   await page.getByLabel('Low-stock threshold (optional)',{exact:true}).fill('5')
   await page.getByRole('dialog').getByRole('button',{name:'Add product',exact:true}).click()
