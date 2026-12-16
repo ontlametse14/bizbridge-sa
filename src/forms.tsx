@@ -1,5 +1,4 @@
 import { useRef, useState, type FormEvent } from 'react'
-import { AlertTriangle } from 'lucide-react'
 import { Field, FormActions, Notice } from './components'
 import { businessToday, cents, expenseCategories, integer, money, paymentMethods, provinces, stages, textValue, validateExpense, validateProduct, validateProfile, validateSale, type Product, type ProfileInput } from './domain'
 import { useWorkspace } from './store'
